@@ -5,7 +5,7 @@
 <h1 align="center">Kamran Bashir Taas</h1>
 
 <p align="center">
-  <strong>MEMS &amp; Semiconductor Microabrication | Sensor Designs,&amp; Sensing System Integration, and Development</strong><br>
+  <strong>MEMS &amp; Semiconductor Microabrication | Sensor Designs,amp; Sensing System Integration, and Development</strong><br>
   Electrical Engineering PhD Researcher · Cleanroom Processing · Device Characterization · Embedded Systems
 </p>
 
